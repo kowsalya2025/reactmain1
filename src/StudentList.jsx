@@ -1,7 +1,6 @@
 import React from "react";
 import StudentCard from "./StudentCard.jsx";
-import kowsalyaPhoto from "./assets/kowsalya.jpg";
-import kowsalyaPhoto1 from "./assets/kowsi1.jpg";
+
 
 
 
@@ -13,7 +12,7 @@ function StudentList() {
       course: "Computer Science",
       isGraduated: false,
       skills: ["React", "Python", "SQL"],
-      photo : kowsalyaPhoto 
+      photo: "/kowsalya.JPG"
     },
     {
       name: "Rahavi",
@@ -21,7 +20,7 @@ function StudentList() {
       course: "Information Technology",
       isGraduated: true,
       skills: ["Java", "Spring Boot", "MySQL"],
-      photo : kowsalyaPhoto1 
+     photo: "/kowsi1.JPG" 
     },
     {
       name: "Anita",
@@ -29,7 +28,7 @@ function StudentList() {
       course: "Electronics",
       isGraduated: false,
       skills: ["C", "C++", "Matlab"],
-      photo : kowsalyaPhoto1 
+      photo: "/kowsi1.JPG" 
     }
   ];
 

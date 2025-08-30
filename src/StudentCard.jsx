@@ -5,6 +5,7 @@ function StudentCard({ name, age, course, isGraduated, skills, photo }) {
   return (
     <div className="student-card">
       <img src={photo} alt={name} className="student-photo" />
+
       <h2>{name}</h2>
       <p>Age: {age}</p>
       <p>Course: {course}</p>
